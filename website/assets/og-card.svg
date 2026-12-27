@@ -1,9 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="ViLok — Programming that reads like English">
   <rect width="1200" height="630" fill="#0f1419"/>
   <rect x="48" y="48" width="1104" height="534" rx="20" fill="#161d24" stroke="#26303b" stroke-width="2"/>
-  <rect x="96" y="110" width="76" height="76" rx="16" fill="#0f1419" stroke="#10b981" stroke-opacity="0.5" stroke-width="2"/>
-  <path d="M114 130 L128 166 L142 130" fill="none" stroke="#10b981" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M142 130 V166 H156" fill="none" stroke="#e6edf3" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(96 110) scale(.3958333333)"><rect width="192" height="192" rx="38" fill="#112832"/><rect x="3" y="3" width="186" height="186" rx="35" fill="none" stroke="#355964" stroke-width="1.3"/><g transform="translate(17.28 17.28) scale(.82)"><polygon points="68,17 124,17 153,46 153,78 130,78 130,56 114,40 78,40 62,56 62,78 39,78 39,46" fill="#58E1B7"/><polygon points="20,78 57,78 110,157 97,177 77,177" fill="#77D4EB"/><polygon points="132,78 168,78 110,177 97,177 110,157 92,131" fill="#85BFEA"/><polygon points="117,169 132,143 172,143 172,169 168,177 112,177" fill="#B5A1F6"/></g></g>
   <text x="194" y="162" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="44" font-weight="700">ViLok</text>
   <text x="96" y="268" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="56" font-weight="700">Programming that reads like English.</text>
   <text x="96" y="330" fill="#93a1b0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="28">Lightweight, security-first language built for humans and AI.</text>

@@ -1,6 +1,7 @@
 {
   "name": "vilok-language-support",
   "displayName": "ViLok",
+  "icon": "icon.png",
   "description": "Experimental language support for ViLok (.vilok): syntax highlighting, beginner snippets, and block editing.",
   "version": "0.2.0",
   "publisher": "vilok",
