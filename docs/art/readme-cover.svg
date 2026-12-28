@@ -12,7 +12,7 @@
 </defs>
 <rect x="1" y="1" width="898" height="254" rx="22" fill="url(#bg)" stroke="#42605f"/>
 <path d="M414 0H878Q900 0 900 22V234Q900 256 878 256H380Z" fill="url(#dots)"/>
-<g transform="translate(35 37) scale(.2864583333)"><rect width="192" height="192" rx="38" fill="#112832"/><rect x="3" y="3" width="186" height="186" rx="35" fill="none" stroke="#355964" stroke-width="1.3"/><g transform="translate(17.28 17.28) scale(.82)"><polygon points="68,17 124,17 153,46 153,78 130,78 130,56 114,40 78,40 62,56 62,78 39,78 39,46" fill="#58E1B7"/><polygon points="20,78 57,78 110,157 97,177 77,177" fill="#77D4EB"/><polygon points="132,78 168,78 110,177 97,177 110,157 92,131" fill="#85BFEA"/><polygon points="117,169 132,143 172,143 172,169 168,177 112,177" fill="#B5A1F6"/></g></g>
+<g transform="translate(35 37) scale(.2864583333)"><rect width="192" height="192" rx="38" fill="#112832"/><rect x="3" y="3" width="186" height="186" rx="35" fill="none" stroke="#355964" stroke-width="1.3"/><g transform="translate(17.28 17.28) scale(.82)"><polygon points="68,11 124,11 153,40 153,72 130,72 130,50 114,34 78,34 62,50 62,72 39,72 39,40" fill="#58E1B7"/><polygon points="20,84 57,84 110,163 97,183 77,183" fill="#77D4EB"/><polygon points="132,84 168,84 110,183 97,183 110,163 92,137" fill="#85BFEA"/><polygon points="117,175 132,149 172,149 172,175 168,183 112,183" fill="#B5A1F6"/></g></g>
 <text x="104" y="70" fill="#a6ecd3" class="mono" font-size="14" letter-spacing="2">LANGUAGE STUDIO</text>
 <text x="32" y="167" fill="#f2fbf7" font-size="90" font-weight="750" letter-spacing="-5">ViLok</text>
 <text x="37" y="206" fill="#d5eae9" font-size="23">Read the program before you run it.</text>
